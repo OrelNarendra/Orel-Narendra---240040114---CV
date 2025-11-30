@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV Bobby Regata</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+    }
+
+    .container {
+      width: 900px;
+      margin: 20px auto;
+      background: white;
+      display: grid;
+      grid-template-columns: 35% 65%;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .left {
+      background: #f39c12;
+      padding: 30px;
+      color: #000;
+    }
+
+    .profile-pic {
+      width: 100%;
+      height: auto;
+      border-radius: 5px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 32px;
+    }
+
+    h3 {
+      font-size: 20px;
+      margin-top: 5px;
+      color: #444;
+    }
+
+    .right {
+      padding: 30px;
+    }
+
+    .section-title {
+      background: #f39c12;
+      display: inline-block;
+      padding: 5px 15px;
+      border-radius: 20px;
+      font-weight: bold;
+      margin: 20px 0 10px;
+    }
+
+    .text-block {
+      margin-bottom: 15px;
+      line-height: 1.6em;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      background: #f39c12;
+      border-radius: 50%;
+      margin-left: 5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- LEFT SECTION -->
+    <div class="left">
+      <img id="profileImage" class="profile-pic" src="" alt="Foto Profil" />
+
+      <h2>Bobby Regata</h2>
+      <h3>Akuntansi</h3>
+
+      <div class="section-title">Contact Info</div>
+      <div class="text-block">
+        <strong>Tempat, Tanggal Lahir</strong><br />
+        Kuching, 9 Desember 1996
+      </div>
+      <div class="text-block">
+        <strong>NIM</strong><br />
+        240040114
+      </div>
+      <div class="text-block">
+        <strong>Email</strong><br />
+        bobby.regata@yahoo.com
+      </div>
+      <div class="text-block">
+        <strong>Alamat</strong><br />
+        Dsn. Mangujaya RT/001 RW/001<br />
+        Ds. Mangunjaya Kec. Mangunjaya Prov, Jawa Barat
+      </div>
+
+      <div class="section-title">Education</div>
+      <div class="text-block">
+        <strong>2016 - sekarang</strong><br />Universitas Galuh Ciamis
+      </div>
+      <div class="text-block">
+        <strong>2012 - 2015</strong><br />SMKN 1 MANGUNJAYA
+      </div>
+      <div class="text-block">
+        <strong>2009 - 2012</strong><br />SMKN 1 MANGUNJAYA
+      </div>
+
+    </div>
+
+    <!-- RIGHT SECTION -->
+    <div class="right">
+
+      <div class="section-title">Profil</div>
+      <div class="text-block">
+        Bobby Regata berpendidikan Universitas Galuh Ciamis. Memiliki pengalaman sebagai Community Officer di BTPN Syariah dengan kemampuan komunikasi dan pelayanan masyarakat.
+      </div>
+
+      <div class="section-title">Experience</div>
+      <div class="text-block">
+        <strong>2016 - 2021</strong> — Community Officer BTPN Syariah<br />
+        Melayani, mendampingi, serta mengelola kegiatan keuangan dan pemberdayaan masyarakat.
+      </div>
+
+      <div class="section-title">Skills</div>
+      <div class="skills">
+        <div>Office Word <span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+        <div>PowerPoint <span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+        <div>Office Excel <span class="dot"></span><span class="dot"></span></div>
+        <div>Office Outlook <span class="dot"></span><span class="dot"></span></div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    // MASUKKAN LINK FOTO PROFIL DI SINI
+    const photoURL = "https://sg.docworkspace.com/d/sIOnwv8iPAaCqsckG?sa=601.1245";
+    document.getElementById("profileImage").src = photoURL;
+  </script>
+</body>
+</html>
